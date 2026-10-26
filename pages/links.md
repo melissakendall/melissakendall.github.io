@@ -128,7 +128,7 @@ permalink: /links
         <!--<td>Pre-order</td>-->
     </tr>
     <tr>
-        <td>Tropes: Second chance romance, childhood friends to lovers, ghosts as tattoos</td>
+        <td>Tropes: Murder mystery, second chance romance, childhood friends to lovers, ghosts as tattoos</td>
         <!--<td>Tropes: Class difference, "Assisted" bathing, lady's maid x employer, FMC disguised as man</td>-->
     </tr>
 </table>
