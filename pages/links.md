@@ -132,3 +132,12 @@ permalink: /links
         <!--<td>Tropes: Class difference, "Assisted" bathing, lady's maid x employer, FMC disguised as man</td>-->
     </tr>
 </table>
+
+<h3 style="text-align:center">Canva Templates</h3>
+
+<ul>
+    <li><a href="https://canva.link/gen5s9ruiy716m7">Merlin Templates</a></li>
+    <li><a href="https://canva.link/h0q37ia4oca3c85">Vampire Diaries Templates</a></li>
+    <li><a href="https://canva.link/pe8hnbeexq8dfrb">Once Upon a Time Templates</a></li>
+    <li><a href="https://canva.link/yvfejsefujrqlik">Supernatural Templates</a>/</li>
+<ul>
